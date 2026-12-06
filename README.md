@@ -44,7 +44,6 @@ Coastal seawalls alter local wave kinematics and generate concentrated dynamic p
 ## How to Run the Case
 From the case directory in an OpenFOAM-8 terminal:
 
-```bash
 blockMesh
 setFields
 interFoam > log.interFoam &
