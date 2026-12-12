@@ -53,13 +53,31 @@ To run the Python post-processing script:
 python postProcessing/Python_Post-processing_Script.py
 
 
-Current Status & Ongoing Work
-Completed: Baseline 2D flume–seawall case setup, initial interFoam simulation run (0–5 s), seawallProbes extraction, and Python pressure time-series plotting (postProcessing/Python_Post-processing_Script.py).
+Key Findings
+Amplification of Local Dynamic Pressures: The simulations demonstrate that the rigid seawall significantly amplifies the local wave forcing. Offshore (probe P0), the wave pressure variation is relatively moderate at approximately 460 Pa. However, wave reflection at the seawall toe (probe P4) generates a peak total pressure of 2,333 Pa at 
+t
+=
+2.60
+t=2.60 s. This represents a local dynamic pressure surge of +1,873 Pa—more than four times the offshore forcing. This intense, localized force slams into the structure's foundation, driving structural instability and scour.
 
-In Progress:
+Cyclic Hydraulic Gradients at the Toe: Resolving the horizontal pressure gradient (
+∂
+p
+/
+∂
+x
+∂p/∂x) across the 0.10 m toe bed (from P3 to P4) reveals a highly dynamic forcing environment. The data captures a rapid cyclic reversal in the hydraulic gradient:
 
-Refining initial pressure/phase initialization (p_rgh / p and alpha.water) to address the t = 0 startup transient seen at probe P5.
+Offshore Suction: A maximum offshore gradient of -3,138 Pa/m is observed at 
+t
+=
+1.98
+t=1.98 s during the rundown phase. This creates a powerful suction force that pulls sediment outward toward the ocean, initiating scour.
 
-Improving mesh generation (snappyHexMesh), boundary condition setup, and post-processing workflows.
+Onshore Stagnation: Less than a quarter of a second later, at 
+t
+=
+2.17
+t=2.17 s, the wave impacts the wall. The pressure rapidly reverses, generating a maximum onshore stagnation gradient of +1,573 Pa/m that pushes inward and downward into the seabed.
 
-Implementing full seabed pore-water pressure gradient and liquefaction susceptibility calculations in Python.
+These cyclic hydraulic gradients provide the quantitative boundary forcing required for one-way coupling with poro-elastic seabed models to evaluate momentary liquefaction and scour initiation.
