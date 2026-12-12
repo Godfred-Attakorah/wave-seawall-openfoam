@@ -15,7 +15,7 @@ Coastal seawalls alter local wave kinematics and generate concentrated dynamic p
 ## 2. Numerical Setup & Software Stack
 - **CFD Framework:** OpenFOAM-8 (`blueCFD-Core-2020` / Linux)
 - **Solver:** `interFoam` (incompressible, isothermal two-phase VOF solver)
-- **Meshing:** `blockMesh` / `snappyHexMesh` (2D configuration)
+- **Meshing:** `blockMesh`(2D configuration)
 - **Post-Processing & Visualization:** ParaView and Python (`NumPy`, `Pandas`, `Matplotlib`)
 
 ### Probe Coordinates
