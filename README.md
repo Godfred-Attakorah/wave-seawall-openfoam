@@ -53,7 +53,7 @@ To run the Python post-processing script:
 python postProcessing/Python_Post-processing_Script.py
 
 
-Key Findings
+**Key Findings**
 •	Amplification of Local Dynamic Pressures: The simulations demonstrate that the rigid seawall significantly amplifies the local wave forcing. Offshore (probe P0), the wave pressure variation is relatively moderate at approximately 460 Pa. However, wave reflection at the seawall toe (probe P4) generates a peak total pressure of 2,333 Pa at t=2.60t=2.60 s. This represents a local dynamic pressure surge of +1,873 Pa, more than four times the offshore forcing. This intense, localized force slams into the structure's foundation, driving structural instability and scour.
 •	Cyclic Hydraulic Gradients at the Toe: Resolving the horizontal pressure gradient (∂p/∂x∂p/∂x) across the 0.10 m toe bed (from P3 to P4) reveals a highly dynamic forcing environment. The data captures a rapid cyclic reversal in the hydraulic gradient:
 o	Offshore Suction: A maximum offshore gradient of -3,138 Pa/m is observed at t=1.98t=1.98 s during the rundown phase. This creates a powerful suction force that pulls sediment outward toward the ocean, initiating scour.
